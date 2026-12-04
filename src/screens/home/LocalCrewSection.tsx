@@ -1,3 +1,4 @@
+import { PHONE_HREF, PHONE_NUMBER } from "@/config/site";
 import { whyCards, stats } from "./home-data";
 import { SectionHeading } from "./SectionHeading";
 
@@ -20,7 +21,7 @@ export function LocalCrewSection() {
             <article key={card.number} className="oc-why-card">
               <div className="oc-card-number">{card.number}</div>
               <h3>{card.title}</h3>
-              <p>{card.description}</p>
+              <p>{renderWhyCardDescription(card.description)}</p>
             </article>
           ))}
         </div>
@@ -34,5 +35,20 @@ export function LocalCrewSection() {
         ))}
       </div>
     </section>
+  );
+}
+
+const PHONE_TOKEN = "{phone}";
+
+function renderWhyCardDescription(description: string) {
+  const [before, after] = description.split(PHONE_TOKEN);
+  if (after === undefined) return description;
+
+  return (
+    <>
+      {before}
+      <a href={PHONE_HREF}>{PHONE_NUMBER}</a>
+      {after}
+    </>
   );
 }
