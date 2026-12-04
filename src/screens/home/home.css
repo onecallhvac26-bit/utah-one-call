@@ -848,6 +848,17 @@
   line-height: 1.65;
 }
 
+.oc-why-card p a {
+  color: var(--blue);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.oc-why-card p a:hover,
+.oc-why-card p a:focus-visible {
+  text-decoration: underline;
+}
+
 .oc-stats {
   display: grid;
   max-width: 1280px;
