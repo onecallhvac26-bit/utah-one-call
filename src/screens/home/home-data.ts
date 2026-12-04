@@ -46,9 +46,9 @@ export const services = [
 export const whyCards = [
   {
     number: "01",
-    title: "You Talk to the Owner",
+    title: "Talk to Our Team",
     description:
-      'Call (801) 864-2045 and Jesse picks up — not an offshore phone bank, not a "we\'ll call you back." You describe the problem to the person who will diagnose it.',
+      "Call {phone} to speak with Jesse or someone on his team. We’ll answer your questions and help you schedule service.",
   },
   {
     number: "02",
